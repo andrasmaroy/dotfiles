@@ -43,5 +43,9 @@ in
     "slack"
     "tableplus"
     "zoom"
+    {
+      name = "zen";
+      args = { appdir = "~/Applications"; };
+    }
   ];
 }
