@@ -1,4 +1,4 @@
-_:
+{ pkgs, ... }:
 let
   username = "andras.maroy";
 in
@@ -27,6 +27,10 @@ in
         enable = true;
         enableFishIntegration = true;
       };
+
+      home.packages = with pkgs; [
+        agent-browser
+      ];
     };
   };
 
