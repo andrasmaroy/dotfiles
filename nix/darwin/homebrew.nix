@@ -18,7 +18,6 @@ let
     "monitorcontrol"
     "orbstack"
     "p4v"
-    "rectangle"
   ];
 
   inUserApps = name: {

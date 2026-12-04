@@ -30,5 +30,6 @@
   imports = [
     ./settings.nix
     ./homebrew.nix
+    ./rectangle.nix
   ];
 }
