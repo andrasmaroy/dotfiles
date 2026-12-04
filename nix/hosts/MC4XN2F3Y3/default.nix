@@ -45,7 +45,9 @@ in
     "zoom"
     {
       name = "zen";
-      args = { appdir = "~/Applications"; };
+      args = {
+        appdir = "~/Applications";
+      };
     }
   ];
 }

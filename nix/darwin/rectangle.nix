@@ -1,6 +1,9 @@
 _: {
   homebrew.casks = [
-    { name = "rectangle"; args.appdir = "~/Applications"; }
+    {
+      name = "rectangle";
+      args.appdir = "~/Applications";
+    }
   ];
 
   system.defaults.WindowManager = {
