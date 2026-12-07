@@ -19,6 +19,11 @@ in
         Port = 443;
         User = "git";
         IdentityFile = "${home}/.ssh/keys/personal/id_github";
+        KexAlgorithms = [
+          "mlkem768x25519-sha256"
+          "sntrup761x25519-sha512"
+          "sntrup761x25519-sha512@openssh.com"
+        ];
       };
 
       "*" = {
