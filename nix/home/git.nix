@@ -192,6 +192,10 @@ in
 
       commit.verbose = true;
       rebase.autoStash = true;
+
+      "url \"git@github.com:\"" = {
+        insteadOf = "https://github.com/";
+      };
     };
 
     maintenance.enable = true;
