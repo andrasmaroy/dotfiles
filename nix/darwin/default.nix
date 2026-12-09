@@ -19,10 +19,11 @@
   system.stateVersion = 7;
 
   environment.shells = [
+    pkgs.bash
     pkgs.fish
-    "/opt/homebrew/bin/bash"
   ];
 
+  programs.bash.enable = true;
   programs.fish.enable = true;
 
   fonts.packages = [ (import ../pkgs { inherit pkgs; }).menlo-nerd-font ];
