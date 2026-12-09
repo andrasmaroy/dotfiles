@@ -415,8 +415,6 @@ command! -bang -nargs=* Rg
 let g:fzf_layout = { 'down': '40%' }
 let g:fzf_preview_window = []
 
-set rtp+=/usr/local/opt/fzf
-set rtp+=/opt/homebrew/opt/fzf
 nmap <Leader>f :Files<CR>
 nmap <Leader>gf :GFiles<CR>
 nmap <Leader>b :Buffers<CR>
@@ -460,13 +458,6 @@ let g:ale_python_black_options = "--target-version py39 -l 119"
 
 " YouCompleteMe
 let g:ycm_autoclose_preview_window_after_insertion = 1
-let g:ycm_python_interpreter_path = ''
-let g:ycm_python_sys_path = []
-let g:ycm_extra_conf_vim_data = [
-  \  'g:ycm_python_interpreter_path',
-  \  'g:ycm_python_sys_path'
-  \]
-let g:ycm_global_ycm_extra_conf = '~/.ycm_global_extra_conf'
 let g:ycm_collect_identifiers_from_tags_files = 1
 
 " Undotree

@@ -24,5 +24,6 @@ in
     ./jq.nix
     ./eza.nix
     ./tealdeer.nix
+    ./vim.nix
   ];
 }
