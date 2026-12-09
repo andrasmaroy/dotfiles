@@ -15,6 +15,7 @@ _: {
       };
 
       tools = {
+        node = "24";
         python = "latest";
       };
     };
