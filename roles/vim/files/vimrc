@@ -201,8 +201,8 @@ if has("autocmd")
 
   " Regenerate tags on write
   autocmd vimrc BufWritePost *
-    \ if exists('b:git_dir') && executable(b:git_dir.'/hooks/ctags') |
-    \   call system('"'.b:git_dir.'/hooks/ctags" &') |
+    \ if !empty(FugitiveWorkTree()) |
+    \   call system('git -C '.shellescape(FugitiveWorkTree()).' ctags &') |
     \ endif
 
   " Show absolute numbers in insert mode, otherwise relative line numbers.
