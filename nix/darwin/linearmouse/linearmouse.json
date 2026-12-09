@@ -1,0 +1,233 @@
+{
+  "$schema": "https://schema.linearmouse.app/0.13.0",
+  "schemes": [
+    {
+      "if": {
+        "device": {
+          "category": "mouse"
+        }
+      },
+      "pointer": {
+        "disableAcceleration": true
+      },
+      "scrolling": {
+        "acceleration": {
+          "vertical": 1
+        },
+        "distance": {
+          "vertical": 3
+        },
+        "speed": {
+          "vertical": 0
+        }
+      }
+    },
+    {
+      "buttons": {
+        "mappings": [
+          {
+            "action": {
+              "keyPress": [
+                "control",
+                "tab"
+              ]
+            },
+            "trigger": {
+              "input": {
+                "wheel": "right"
+              }
+            }
+          },
+          {
+            "action": {
+              "keyPress": [
+                "control",
+                "shift",
+                "tab"
+              ]
+            },
+            "trigger": {
+              "input": {
+                "wheel": "left"
+              }
+            }
+          }
+        ]
+      },
+      "if": [
+        {
+          "app": "org.mozilla.firefox",
+          "device": {
+            "category": "mouse"
+          }
+        },
+        {
+          "app": "com.google.Chrome",
+          "device": {
+            "category": "mouse"
+          }
+        },
+        {
+          "app": "app.zen-browser.zen",
+          "device": {
+            "category": "mouse"
+          }
+        },
+        {
+          "app": "com.kagi.kagimacOS",
+          "device": {
+            "category": "mouse"
+          }
+        },
+        {
+          "app": "com.apple.Safari",
+          "device": {
+            "category": "mouse"
+          }
+        }
+      ]
+    },
+    {
+      "if": {
+        "app": "com.google.Chrome",
+        "device": {
+          "category": "mouse"
+        }
+      },
+      "scrolling": {
+        "acceleration": {
+          "horizontal": 1
+        },
+        "distance": {
+          "horizontal": 3
+        },
+        "smoothed": {
+          "horizontal": {
+            "enabled": false
+          }
+        },
+        "speed": {
+          "horizontal": 0
+        }
+      }
+    },
+    {
+      "buttons": {
+        "mappings": [
+          {
+            "outcomes": {
+              "shortPress": {
+                "keyPress": [
+                  "command",
+                  "d"
+                ]
+              }
+            },
+            "trigger": {
+              "input": {
+                "button": 3
+              }
+            }
+          },
+          {
+            "outcomes": {
+              "shortPress": {
+                "keyPress": [
+                  "command",
+                  "e"
+                ]
+              }
+            },
+            "trigger": {
+              "input": {
+                "button": 4
+              }
+            }
+          },
+          {
+            "action": "media.volumeUp",
+            "trigger": {
+              "input": {
+                "wheel": "right"
+              }
+            }
+          },
+          {
+            "action": "media.volumeDown",
+            "trigger": {
+              "input": {
+                "wheel": "left"
+              }
+            }
+          }
+        ]
+      },
+      "if": {
+        "app": "com.google.Chrome.app.kjgfgldnnfoeklkmfkjfagphfepbbdan",
+        "device": {
+          "category": "mouse"
+        }
+      }
+    },
+    {
+      "buttons": {
+        "mappings": [
+          {
+            "outcomes": {
+              "shortPress": {
+                "keyPress": [
+                  "shift",
+                  "command",
+                  "a"
+                ]
+              }
+            },
+            "trigger": {
+              "input": {
+                "button": 3
+              }
+            }
+          },
+          {
+            "outcomes": {
+              "shortPress": {
+                "keyPress": [
+                  "shift",
+                  "command",
+                  "v"
+                ]
+              }
+            },
+            "trigger": {
+              "input": {
+                "button": 4
+              }
+            }
+          },
+          {
+            "action": "media.volumeUp",
+            "trigger": {
+              "input": {
+                "wheel": "right"
+              }
+            }
+          },
+          {
+            "action": "media.volumeDown",
+            "trigger": {
+              "input": {
+                "wheel": "left"
+              }
+            }
+          }
+        ]
+      },
+      "if": {
+        "app": "us.zoom.xos",
+        "device": {
+          "category": "mouse"
+        }
+      }
+    }
+  ]
+}

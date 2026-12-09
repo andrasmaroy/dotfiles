@@ -12,7 +12,6 @@ let
     "itsycal"
     "jordanbaird-ice"
     "keepingyouawake"
-    "linearmouse"
     "logseq"
     "maccy"
     "monitorcontrol"

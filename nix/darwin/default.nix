@@ -31,5 +31,6 @@
     ./settings.nix
     ./homebrew.nix
     ./rectangle.nix
+    ./linearmouse
   ];
 }
