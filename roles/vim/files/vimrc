@@ -205,6 +205,12 @@ if has("autocmd")
     \   call system('git -C '.shellescape(FugitiveWorkTree()).' ctags &') |
     \ endif
 
+  " Use the tags file the git hooks write into the git dir (works with worktrees)
+  autocmd vimrc BufNewFile,BufReadPost *
+    \ if !empty(FugitiveGitDir()) |
+    \   let &l:tags = escape(FugitiveGitDir().'/tags', ', \').','.&g:tags |
+    \ endif
+
   " Show absolute numbers in insert mode, otherwise relative line numbers.
   autocmd vimrc InsertEnter * :setl number norelativenumber
   autocmd vimrc InsertLeave * :setl relativenumber

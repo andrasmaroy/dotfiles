@@ -1,17 +1,27 @@
 {
   config,
+  lib,
   pkgs,
   ...
 }:
 let
   xdgGit = "${config.xdg.configHome}/git";
+  ctagsHook =
+    name:
+    pkgs.writeShellScript name ''
+      "${xdgGit}/ctags" >/dev/null 2>&1 &
+    '';
 in
 {
   home.packages = [ pkgs.delta ];
 
   xdg.configFile = {
     "git/githelpers".source = ./git/githelpers;
-    "git/ctags".source = ./git/ctags;
+    "git/ctags".source = pkgs.replaceVarsWith {
+      src = ./git/ctags;
+      replacements.ctags = lib.getExe' pkgs.ctags "ctags";
+      isExecutable = true;
+    };
   };
 
   programs.git = {
@@ -69,9 +79,9 @@ in
     ];
 
     hooks = {
-      post-checkout = ./git/hooks/post-checkout;
-      post-commit = ./git/hooks/post-commit;
-      post-merge = ./git/hooks/post-merge;
+      post-checkout = ctagsHook "post-checkout";
+      post-commit = ctagsHook "post-commit";
+      post-merge = ctagsHook "post-merge";
       post-rewrite = ./git/hooks/post-rewrite;
     };
 
