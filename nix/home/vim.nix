@@ -67,15 +67,15 @@ in
     })
   ];
 
-  home.file = {
-    ".vimrc".source = link "roles/vim/files/vimrc";
-    ".ctags".source = link "roles/vim/files/ctags";
+  xdg.configFile = {
+    "vim/vimrc".source = link "config/vim/vimrc";
+    "ctags/default.ctags".source = link "config/vim/ctags";
 
-    ".vim/pack".source = "${vimPack}/pack";
+    "vim/pack".source = "${vimPack}/pack";
   };
 
   home.activation.vimDirs = lib.hm.dag.entryAfter [ "writeBoundary" ] ''
-    run mkdir -p $VERBOSE_ARG "$HOME/.vim/backup" "$HOME/.vim/swap" "$HOME/.vim/undo"
-    run chmod 700 $VERBOSE_ARG "$HOME/.vim/backup" "$HOME/.vim/swap" "$HOME/.vim/undo"
+    run mkdir -p $VERBOSE_ARG ${config.xdg.stateHome}/vim/{backup,swap,undo}
+    run chmod 700 $VERBOSE_ARG ${config.xdg.stateHome}/vim ${config.xdg.stateHome}/vim/{backup,swap,undo}
   '';
 }

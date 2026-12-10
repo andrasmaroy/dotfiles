@@ -19,7 +19,7 @@ in
     "git/githelpers".source = ./git/githelpers;
     "git/ctags".source = pkgs.replaceVarsWith {
       src = ./git/ctags;
-      replacements.ctags = lib.getExe' pkgs.ctags "ctags";
+      replacements.ctags = lib.getExe' pkgs.universal-ctags "ctags";
       isExecutable = true;
     };
   };

@@ -17,7 +17,6 @@
 
   home.packages = with pkgs; [
     ast-grep
-    ctags
     fd
     gh
     gnugrep
@@ -25,6 +24,7 @@
     ripgrep
     sd
     terminal-notifier
+    universal-ctags
     xh
     yq
   ];

@@ -30,8 +30,12 @@ set hidden
 
 " Don't use viminfo when in diff mode, messes up cursor position
 if &diff
-    set viminfo="NONE"
+    set viminfofile=NONE
+else
+    set viminfofile=~/.local/state/vim/viminfo
 endif
+
+let g:netrw_home='~/.local/state/vim'
 
 " ================================ LOOK & FEEL =================================
 
@@ -67,15 +71,15 @@ set nobackup
 " use rename-and-write-new method whenever safe
 set backupcopy=auto
 " consolidate the writebackups
-set backupdir^=~/.vim/backup//
+set backupdir^=~/.local/state/vim/backup//
 
 " Protect changes between writes.
 set swapfile
-set directory^=~/.vim/swap//
+set directory^=~/.local/state/vim/swap//
 
 " Keep undo history across sessions, by storing in file.
 set undofile
-set undodir^=~/.vim/undo//
+set undodir^=~/.local/state/vim/undo//
 
 " ================================ INDENTATION =================================
 
@@ -477,6 +481,3 @@ let g:copilot_no_tab_map = v:true
 " Load all plugins now.
 " Plugins need to be added to runtimepath before helptags can be generated.
 packloadall
-" Load all of the helptags now, after plugins have been loaded.
-" All messages and errors will be ignored.
-silent! helptags ALL

@@ -2,5 +2,6 @@
 --tag-relative=yes
 --exclude=.git
 
---python-kinds=-i
+--kinds-python=-i
+--exclude=build/*
 --exclude=*/build/*
