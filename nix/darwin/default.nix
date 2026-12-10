@@ -6,10 +6,13 @@
 
   nix.channel.enable = false;
 
-  nix.settings.experimental-features = [
-    "nix-command"
-    "flakes"
-  ];
+  nix.settings = {
+    experimental-features = [
+      "nix-command"
+      "flakes"
+    ];
+    use-xdg-base-directories = true;
+  };
 
   home-manager = {
     useGlobalPkgs = true;
