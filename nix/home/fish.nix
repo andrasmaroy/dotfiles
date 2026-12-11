@@ -43,7 +43,6 @@
 
       fish_add_path /usr/local/sbin
       fish_add_path "$XDG_BIN_HOME/$(uname -s)"
-      fish_add_path "$HOME/trigger-cli"
       if test -n "$SSH_CONNECTION"
           fish_add_path -g "$XDG_BIN_HOME/remote_utils"
       end

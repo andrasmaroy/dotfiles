@@ -31,6 +31,10 @@ in
       home.packages = with pkgs; [
         agent-browser
       ];
+
+      home.sessionPath = [
+        "$HOME/trigger-cli"
+      ];
     };
   };
 
