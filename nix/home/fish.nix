@@ -42,11 +42,10 @@
       fish_add_path --move /nix/var/nix/profiles/default/bin
 
       fish_add_path /usr/local/sbin
-      fish_add_path "$HOME/.bin"
-      fish_add_path "$HOME/.bin/$(uname -s)"
+      fish_add_path "$XDG_BIN_HOME/$(uname -s)"
       fish_add_path "$HOME/trigger-cli"
       if test -n "$SSH_CONNECTION"
-          fish_add_path -g "$HOME/.bin/remote_utils"
+          fish_add_path -g "$XDG_BIN_HOME/remote_utils"
       end
       fish_add_path "$REX_BIN_DIR"
 
