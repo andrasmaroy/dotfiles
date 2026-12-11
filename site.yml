@@ -12,7 +12,6 @@
     - bash
     - git
     - ssh
-    - vim
     - tmux
     - packages
     - profile

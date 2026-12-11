@@ -4,9 +4,6 @@ tmux-*.log
 result
 result-*
 
-roles/vim/files/vim/backup
-roles/vim/files/vim/swap
-roles/vim/files/vim/undo
 bin
 !bin/Darwin/linux
 !bin/Darwin/ansible-vault-pass
