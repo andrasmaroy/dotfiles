@@ -16,9 +16,9 @@ in
   home.packages = [ pkgs.delta ];
 
   xdg.configFile = {
-    "git/githelpers".source = ./git/githelpers;
+    "git/githelpers".source = ../../config/git/githelpers;
     "git/ctags".source = pkgs.replaceVarsWith {
-      src = ./git/ctags;
+      src = ../../config/git/ctags;
       replacements.ctags = lib.getExe' pkgs.universal-ctags "ctags";
       isExecutable = true;
     };
@@ -82,7 +82,7 @@ in
       post-checkout = ctagsHook "post-checkout";
       post-commit = ctagsHook "post-commit";
       post-merge = ctagsHook "post-merge";
-      post-rewrite = ./git/hooks/post-rewrite;
+      post-rewrite = ../../config/git/hooks/post-rewrite;
     };
 
     includes = [ { path = "~/.dotoverrides/gitconfig"; } ];
