@@ -10,8 +10,5 @@
     - geerlingguy.mac.homebrew
     - brew_prefix_fact
     - bash
-    - git
-    - ssh
     - tmux
-    - packages
     - profile
