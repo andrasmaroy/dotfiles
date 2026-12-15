@@ -18,6 +18,7 @@ in
         HostName = "ssh.github.com";
         Port = 443;
         User = "git";
+        IdentityAgent = "SSH_AUTH_SOCK";
         IdentityFile = "${home}/.ssh/keys/personal/id_github";
         KexAlgorithms = [
           "mlkem768x25519-sha256"
