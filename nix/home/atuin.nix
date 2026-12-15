@@ -1,4 +1,8 @@
-_: {
+_:
+let
+  c = import ./base16-tomorrow-night-eighties.nix;
+in
+{
   programs.atuin = {
     enable = true;
     enableFishIntegration = true;
@@ -23,21 +27,21 @@ _: {
       Tomorrow-Night-Eighties = {
         theme.name = "Tomorrow-Night-Eighties";
         colors = {
-          AlertInfo = "#6699cc";
-          AlertWarn = "#ffcc66";
-          AlertError = "#f2777a";
-          Annotation = "#999999";
-          Base = "#cccccc";
-          Guidance = "#99cc99";
-          Important = "#f99157";
-          Title = "#cc99cc";
-          Muted = "#999999";
-          SyntaxCommand = "#6699cc";
-          SyntaxFlag = "#cc99cc";
-          SyntaxString = "#99cc99";
-          SyntaxVariable = "#f2777a";
-          SyntaxOperator = "#66cccc";
-          SyntaxComment = "#999999";
+          AlertInfo = c.base0D;
+          AlertWarn = c.base0A;
+          AlertError = c.base08;
+          Annotation = c.base03;
+          Base = c.base05;
+          Guidance = c.base0B;
+          Important = c.base09;
+          Title = c.base0E;
+          Muted = c.base03;
+          SyntaxCommand = c.base0D;
+          SyntaxFlag = c.base0E;
+          SyntaxString = c.base0B;
+          SyntaxVariable = c.base08;
+          SyntaxOperator = c.base0C;
+          SyntaxComment = c.base03;
         };
       };
     };

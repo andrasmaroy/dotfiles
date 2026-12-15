@@ -1,4 +1,8 @@
-_: {
+_:
+let
+  c = import ./base16-tomorrow-night-eighties.nix;
+in
+{
   programs.fzf = {
     enable = true;
     enableFishIntegration = true;
@@ -10,27 +14,27 @@ _: {
 
     # Tomorrow Night Eighties
     colors = {
-      fg = "#cccccc:regular";
-      "fg+" = "#cccccc:regular";
-      bg = "#2d2d2d";
-      "bg+" = "#515151";
-      hl = "#b777e0";
-      "hl+" = "#b777e0";
-      info = "#999999";
-      marker = "#ffcc66";
-      prompt = "#9ec400";
-      spinner = "#54ced6";
-      pointer = "#6699cc";
-      header = "#6699cc";
-      gutter = "#2d2d2d";
-      border = "#515151";
-      scrollbar = "#999999";
-      preview-scrollbar = "#999999";
-      preview-label = "#6699cc";
-      label = "#f99157";
-      query = "#cccccc:regular";
-      preview-border = "#515151";
-      separator = "#515151";
+      fg = "${c.base05}:regular";
+      "fg+" = "${c.base05}:regular";
+      bg = c.base00;
+      "bg+" = c.base02;
+      hl = c.base0E;
+      "hl+" = c.base0E;
+      info = c.base03;
+      marker = c.base0A;
+      prompt = c.base0B;
+      spinner = c.base0C;
+      pointer = c.base0D;
+      header = c.base0D;
+      gutter = c.base00;
+      border = c.base02;
+      scrollbar = c.base03;
+      preview-scrollbar = c.base03;
+      preview-label = c.base0D;
+      label = c.base09;
+      query = "${c.base05}:regular";
+      preview-border = c.base02;
+      separator = c.base02;
     };
   };
 }
