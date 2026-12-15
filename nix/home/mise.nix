@@ -12,6 +12,8 @@ _: {
         ];
 
         python.uv_venv_auto = "create|source";
+
+        sops.rops = false;
       };
 
       tools = {
