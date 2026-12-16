@@ -36,5 +36,6 @@
     ./homebrew.nix
     ./rectangle.nix
     ./linearmouse
+    ./rex.nix
   ];
 }
