@@ -10,13 +10,13 @@ let
     "disk-inventory-x"
     "ghostty"
     "itsycal"
-    "jordanbaird-ice"
     "keepingyouawake"
     "logseq"
     "maccy"
     "monitorcontrol"
     "orbstack"
     "p4v"
+    "thaw"
   ];
 
   inUserApps = name: {
